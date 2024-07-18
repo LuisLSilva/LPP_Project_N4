@@ -1,0 +1,36 @@
+
+
+English:
+
+Inheritance and Polymorphism
+
+
+Create the Appliance class that has a brand, a maximum power (in watts), and a state (on or off); the class should have a consumption method that returns the current consumption per hour (0 in case it is off).
+Create the TV class that inherits from Appliance and adds three attributes to the inherited attributes from the superclass: a channel that can be changed, a sound volume that can also be changed, and a fixed screen size.
+Create the Microwave class that inherits from Appliance and adds two attributes to the inherited attributes from the superclass: a power when turned on (lower than the maximum power and requiring a redefine of the consumption method) and a runtime.
+Create the SoundColumn class with attributes power (in watts) and state (on or off); the TV class should have an object of this class as an attribute (when the column is on, it increases the TV's consumption).
+All classes should have the usual access methods, constructors (parameterless, with parameters, and copy constructor), and toString method overload.
+
+
+References:
+
+https://www.devmedia.com.br/entendendo-e-aplicando-heranca-em-java/24544
+https://www.devmedia.com.br/heranca-versus-composicao-qual-utilizar/26145
+https://www.devmedia.com.br/entendendo-o-conceito-de-heranca-e-composicao/25456
+https://wiki.portugal-a-programar.pt/dev_geral:java:tutorial:044_jpoocomposicao
+
+
+Português:
+
+Herança e Polimorfismo
+
+
+Criar a classe Eletrodoméstico que possui uma marca, uma potência máxima (em watts) e um estado (ligado ou desligado); a classe deverá possuir o método consumo que retorna o consumo atual por hora (0, no caso de estar desligado).
+Criar a classe Tv que herda de Eletrodoméstico e acrescenta três atributos aos atributos herdados da superclasse: um canal que pode ser alterado, um volume de som que também pode ser alterado e um tamanho de ecrã fixo.
+Criar a classe MicroOndas que herda de Eletrodoméstico e acrescenta dois atributos aos atributos herdados da superclasse: uma potência quando ligado (inferior à potência máxima e obrigando a redefinir o método consumo) e um tempo de funcionamento.
+Criar a classe ColunaSom com os atributos potência (em watts) e estado (ligado ou desligado); a classe Tv deverá possuir como atributo um objeto desta classe (quando a coluna está ligada, aumenta o consumo da Tv).
+Todas as classes devem ter o habituais métodos de acesso, construtores (sem parâmetros, com parâmetros e de cópia) e sobrecarga de toString.
+
+
+
+
